@@ -1,0 +1,21 @@
+{
+  "hosting": {
+    "public": "public",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "cleanUrls": true,
+    "rewrites": [
+      {
+        "source": "/servicios",
+        "destination": "/business.html"
+      },
+      {
+        "source": "/podcast",
+        "destination": "/metamorfosis.html"
+      }
+    ]
+  }
+}

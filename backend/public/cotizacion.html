@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <link rel="icon" type="image/x-icon" href="/static/img/logo_metamorfosis.ico" sizes="96x96" />
+    <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XSEYNEG6Q5"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XSEYNEG6Q5');
+</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cotización de Asesoría Pensional - Metamorfosis</title>
+    <meta name="description" content="Solicita una cotización personalizada para tu asesoría de pensión. Te ayudamos a resolver dudas, hacer proyecciones y trámites de pensión.">
+    <link rel="canonical" href="https://tudominio.com/cotizacion.html">
+    <link rel="stylesheet" href="/static/css/main2.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+   
+</head>
+<body>
+    <header class="main-header">
+        <nav class="navbar">
+            <div class="logo">
+                <a href="/">
+                <img src="/static/img/logo_metamorfosis.png" 
+                alt="Logo Metamorfosis" 
+                class="logo-header">
+                </a>
+            </div>
+            <div class="menu-toggle" id="mobile-menu" aria-expanded="false">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <ul class="nav-links"> <li><a href="/">Inicio</a></li>
+                <li><a href="/servicios">Servicios</a></li>
+                <li><a href="/podcast">Podcast</a></li>
+                <li><a href="/cotizacion">Cotización</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="cotizacion" class="section">
+            <div class="container">
+                <h2 class="section-title">Solicita una cotización</h2>            
+                <p class="section-description">
+                    Completa este formulario para que podamos entender tus necesidades y darte una propuesta personalizada sobre nuestros servicios de asesoría pensional. Te responderemos en un máximo de 36 horas.            
+                </p>  
+                <form class="contact-form" id="contact-form-formspree">
+                    <div class="form-group">
+                        <label for="name">Nombre completo <span class="required">*</span></label>
+                        <input type="text" id="name" name="name" placeholder="Tu nombre y apellido" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Correo electrónico <span class="required">*</span></label>
+                        <input type="email" id="email" name="_replyto" placeholder="ejemplo@correo.com" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="phone">Número celular <span class="required">*</span></label>
+                        <input type="tel" id="phone" name="phone" placeholder="+57 3XX XXX XXXX" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="service">Servicio de interés <span class="required">*</span></label>
+                        <select id="service" name="service" required>
+                            <option value="">Selecciona un servicio</option>
+                            <option value="tramites-pension">Solicitud de pensión</option>
+                            <option value="proyecciones-pension">Proyecciones de pensión</option>
+                            <option value="historia-laboral">Revisión de historia laboral</option>
+                            <option value="conferencia">Conferencia</option>
+                            <option value="afiliaciones">Afiliaciones a seguridad social</option>
+                            <option value="otro">Otro</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">Tu mensaje <span class="required">*</span></label>
+                        <textarea id="message" name="message" rows="5" placeholder="Cuéntanos más sobre tu caso pensional o pregunta específica." required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="cta-button">Enviar Solicitud</button>
+                </form>
+                <div id="form-status" style="margin-top: 20px;"></div>
+            </div>
+            <div id="success-modal" class="modal">
+                <div class="modal-content">
+                    <span class="close-button">×</span>
+                    <div class="modal-body">
+                        <h3>¡Solicitud Enviada!</h3>
+                        <p>Tu mensaje ha sido enviado con éxito. Te responderé a la brevedad posible.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="listen-on" class="section alternate-section section-animated js-left-to-right">
+    <div class="container text-center">
+        
+        <div class="social-icons">
+            <a href="https://www.facebook.com/tu_nombre_de_perfil" target="_blank" aria-label="Síguenos en Facebook">
+                <i class="fab fa-facebook-f"></i>
+            </a>
+            <a href="https://www.instagram.com/pensiones.metamorfosis" target="_blank" aria-label="Síguenos en Instagram">
+                <i class="fab fa-instagram"></i>
+            </a>
+            <a href="https://www.youtube.com/@entrehumanos-andreasanchez" target="_blank" aria-label="Escuchar en Youtube">
+                <i class="fab fa-youtube"></i>
+            </a>
+        </div>
+
+        <p>© 2025 Andrea Sánchez. Todos los derechos reservados. | <a href="politica-datos.html">Política de tratamiento de datos</a></p>         
+               
+    </div>
+    </footer>
+    <a href="https://api.whatsapp.com/send?phone=573156439156&text=Hola%20Andrea,%20me%20gustaría%20agendar%20una%20cita." 
+        class="whatsapp-float" 
+        target="_blank" 
+        aria-label="Chatear por WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+    <script src="/static/js/main.js"></script>
+</body>
+</html>

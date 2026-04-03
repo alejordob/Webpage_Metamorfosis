@@ -1,0 +1,289 @@
+/* Estilos para botones */
+.cta-button {
+    background-color: var(--accent-color);
+    color: #fff;
+    padding: 1rem 2rem;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    border: none;
+    cursor: pointer;
+}
+
+.cta-button:hover {
+    background-color: var(--accent-color);
+}
+
+/* Estilos para secciones de la página */
+.section {
+    padding: 4rem 0;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+    color: var(--primary-color);
+}
+
+.alternate-section {
+    background-color: #f9f9f9;
+}
+
+/* Estilos para tarjetas o 'cards' de servicios */
+.cards-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 2rem;
+    width: 300px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.card-icon {
+    font-size: 3rem;
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+}
+
+.card-title {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.card-description {
+    color: #666;
+}
+
+/* Estilos para la sección de clientes */
+.clients-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 4rem;
+    margin-top: 3rem;
+}
+
+.client-item {
+    text-align: center;
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: var(--primary-color);
+}
+
+/* Estilos para la sección de campos de acción (ahora con tarjetas e iconos) */
+.action-fields {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+    margin-top: 2rem;
+}
+
+.field-item {
+    background-color: #fff;
+    padding: 2.5rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+    width: 300px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.field-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+.field-icon {
+    font-size: 3rem;
+    color: var(--secondary-color);
+    margin-bottom: 1rem;
+}
+
+.field-title {
+    font-size: 1.5rem;
+    color: var(--primary-color);
+    margin: 0;
+}
+
+/* Nuevo estilo para la descripción de los campos de acción */
+.field-description {
+    color: #666;
+    margin-top: 1rem;
+}
+
+/* Estilos para el reproductor de podcast (se mantiene para tu otra página) */
+.podcast-player {
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 1.5rem;
+    max-width: 600px;
+    margin: 2rem auto;
+}
+
+.podcast-image {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+}
+
+.podcast-title {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--primary-color);
+}
+
+.podcast-description {
+    color: #666;
+    margin-top: 0.5rem;
+}
+
+/* Estilos para la galería de testimonios o citas (se mantiene) */
+.testimonial-grid {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 3rem;
+}
+
+.testimonial-card {
+    background-color: #fff;
+    color: var(--text-color);
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    max-width: 400px;
+    text-align: center;
+    position: relative;
+    font-style: italic;
+}
+
+.testimonial-card::before {
+    content: ''; /* Quitamos el contenido para la comilla */
+}
+
+.testimonial-quote-icon {
+    font-size: 3rem;
+    color: var(--secondary-color);
+    margin-bottom: 1rem;
+}
+
+.testimonial-author {
+    font-weight: bold;
+    margin-top: 1rem;
+    font-style: normal;
+}
+
+/* Estilo para destacar un enlace en la navegación */
+.highlighted-link {
+    background-color: var(--primary-color);
+    color: #fff !important;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.highlighted-link:hover {
+    background-color: var(--accent-color);
+    color: var(--primary-color) !important;
+}
+
+/* Estilos para el formulario de contacto */
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    max-width: 500px;
+    margin: 2rem auto;
+    text-align: left;
+    gap: 1rem;
+}
+
+.contact-form label {
+    font-weight: bold;
+    color: var(--text-color);
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 0.8rem;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+/* Nuevos estilos para la sección de 'Quién Soy' */
+.profile-section {
+    display: flex;
+    align-items: center;
+    gap: 4rem;
+    text-align: left;
+    flex-wrap: wrap;
+}
+
+.profile-image {
+    flex: 1;
+    min-width: 300px;
+}
+
+.profile-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+.profile-text {
+    flex: 2;
+    min-width: 300px;
+}
+/* Estilos para las animaciones al hacer scroll */
+.section-animated {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 1s ease-out, transform 1s ease-out;
+}
+
+.section-animated.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.js-left-to-right {
+    transform: translateX(-100px);
+}
+
+.js-left-to-right.is-visible {
+    transform: translateX(0);
+}
+
+.js-right-to-left {
+    transform: translateX(100px);
+}
+
+.js-right-to-left.is-visible {
+    transform: translateX(0);
+}
+
+.js-left-to-right, .js-right-to-left {
+    opacity: 0;
+    transition: opacity 1s ease-out, transform 1s ease-out;
+}
